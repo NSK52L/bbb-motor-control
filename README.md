@@ -4,7 +4,7 @@ A potentiometer sets a speed reference. A multithreaded C program on the BeagleB
 
 **Authors:** Nour KHEMIRI and Nerimen SAHLI, National Engineering School of Tunis (ENIT), Real-Time Embedded Systems course project.
 
-![Test bench](website/media/photos/test-bench.jpg)
+![Test bench](media/photos/test-bench.jpg)
 
 ## How it works
 
