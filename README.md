@@ -167,9 +167,3 @@ The simulation and P-only logs were also recorded with KP = 61000. To reproduce 
 **Timing:** median processing time was about 0.6 ms (maximum below 1 ms) for a 100 ms period. 99 % of ticks had less than 1 ms of jitter, with one delay of about 22 ms at startup. These measurements do not prove a hard real-time guarantee.
 
 To regenerate the plots: `pip install pandas matplotlib`, then `python tools/plot_log.py`.
-
-## Limitations
-
-- No timeout on the encoder: a stopped motor can keep its last speed value.
-- Only the period is measured, not the pulse high time (`ht_ns` is `-1` in the logs).
-- One motor direction only.
