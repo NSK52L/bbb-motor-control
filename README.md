@@ -24,7 +24,7 @@ A timer wakes four `SCHED_FIFO` threads: a dispatcher (with a heartbeat output),
 | `driver/` | Speed-measurement kernel module and Device Tree overlay |
 | `results/` | CSV logs and plots of each test |
 | `tools/` | Plot generator |
-| `website/` | Project website, photos and videos |
+| `website/` | Project website with photos, videos and graphs |
 
 ## Hardware
 
