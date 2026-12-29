@@ -1,0 +1,19 @@
+# build outputs
+build/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.dtbo
+Module.symvers
+modules.order
+
+# local files
+__pycache__/
+.DS_Store
+*.swp
+
+# original recordings (contain location metadata)
+*.MOV
+*.mov
