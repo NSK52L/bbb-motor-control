@@ -37,7 +37,7 @@ A timer wakes four `SCHED_FIFO` threads: a dispatcher (with a heartbeat output),
 | Driver activity output | P8_10 |
 | Program heartbeat | P8_07 |
 
-> ⚠️ BBB GPIOs accept **3.3 V** at most and the analog inputs **1.8 V** at most. Power the potentiometer from VDD_ADC (P9_32) and GNDA (P9_34). The encoder needs a suitable interface circuit and a common ground.
+> ⚠️ BBB GPIOs accept **3.3 V** and the analog inputs **1.8 V** at most. Power the potentiometer from VDD_ADC (P9_32) and GNDA (P9_34). The encoder needs a suitable interface circuit and a common ground.
 
 The build files were reorganized after the last hardware test and have not been run on a board since. The project was built on a school test bench. Its motor, driver board and encoder references are not documented, so another setup needs its own calibration table (in `app/control_c_lib.c`) and gains.
 
